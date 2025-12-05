@@ -1,0 +1,14 @@
+C:\lexicon_dotnet_nov25\AssetManager\AssetManager\obj\Debug\net10.0\AssetManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\lexicon_dotnet_nov25\AssetManager\AssetManager\obj\Debug\net10.0\AssetManager.AssemblyInfoInputs.cache
+C:\lexicon_dotnet_nov25\AssetManager\AssetManager\obj\Debug\net10.0\AssetManager.AssemblyInfo.cs
+C:\lexicon_dotnet_nov25\AssetManager\AssetManager\obj\Debug\net10.0\AssetManager.csproj.CoreCompileInputs.cache
+C:\lexicon_dotnet_nov25\AssetManager\AssetManager\bin\Debug\net10.0\AssetManager.exe
+C:\lexicon_dotnet_nov25\AssetManager\AssetManager\bin\Debug\net10.0\AssetManager.deps.json
+C:\lexicon_dotnet_nov25\AssetManager\AssetManager\bin\Debug\net10.0\AssetManager.runtimeconfig.json
+C:\lexicon_dotnet_nov25\AssetManager\AssetManager\bin\Debug\net10.0\AssetManager.dll
+C:\lexicon_dotnet_nov25\AssetManager\AssetManager\bin\Debug\net10.0\AssetManager.pdb
+C:\lexicon_dotnet_nov25\AssetManager\AssetManager\obj\Debug\net10.0\AssetManager.dll
+C:\lexicon_dotnet_nov25\AssetManager\AssetManager\obj\Debug\net10.0\refint\AssetManager.dll
+C:\lexicon_dotnet_nov25\AssetManager\AssetManager\obj\Debug\net10.0\AssetManager.pdb
+C:\lexicon_dotnet_nov25\AssetManager\AssetManager\obj\Debug\net10.0\AssetManager.genruntimeconfig.cache
+C:\lexicon_dotnet_nov25\AssetManager\AssetManager\obj\Debug\net10.0\ref\AssetManager.dll
